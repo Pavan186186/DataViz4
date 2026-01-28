@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homework #4: D3 Transitions</title>
+    <link rel="stylesheet" href="ptallap2.css">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+<body>
+    <header>
+        <h1>Homework #4: D3 Transitions</h1>
+        <h2>Pavan Teja Tallapalli</h2>
+        <p>ptallap2@asu.edu</p>
+    </header>
+    <main class="container">
+        <div id="controls" class="panel">
+            <h3>Controls</h3>
+            <label for="dataset-select">Dataset:</label>
+            <select id="dataset-select">
+                <option value="penguins_cleaned.csv">Penguins</option>
+                <option value="Pokemon.csv">Pokemon</option>
+                <option value="/testing/data/Test1.csv">Test1</option>
+                <option value="/testing/data/Test2.csv">Test2</option>
+            </select>
+            <label for="x-select">X-Attribute(Quantitative):</label>
+            <select id="x-select"></select>
+            <label for="y-select">Y-Attribute(Quantitative):</label>
+            <select id="y-select"></select>
+            <label for="color-select">Color(Categorical):</label>
+            <select id="color-select"></select>
+            <label for="boxplot-select">Box Plot(Quantitative):</label>
+            <select id="boxplot-select"></select>
+            <label for="plot-toggle">Plot Type:</label>
+            <select id="plot-toggle">
+                <option value="box">Box Plot</option>
+                <option value="violin">Violin Plot</option>
+            </select>
+            <div class="selection-info">
+                <strong>Selected Points:</strong>
+                <span id="selection-count">0</span>
+            </div>
+        </div>
+        <div id="scatter-plot-panel" class="panel">
+            <h3>Scatter Plot</h3>
+            <svg id="scatter-svg"></svg>
+        </div>
+        <div id="box-plot-panel" class="panel">
+            <h3>Box Plot</h3>
+            <svg id="boxplot-svg"></svg>
+        </div>
+    </main>
+    <script src="ptallap2.js"></script>
+</body>
+</html>
